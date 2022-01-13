@@ -50,8 +50,8 @@ YI:
 
 `plot_quantum_circuit(qubits,cir)`
 
-![QFT_8_pqc](https://github.com/ElonDormancy/QuantumSimulator/blob/main/doc/QSCYI/QFT_8.png)
+![QFT_8_pqc](https://github.com/ElonDormancy/QuantumSimulator/blob/main/doc/QSCYI/QFT_8_pqc.png)
 
 Qcircuit:
 
-![QFT_8_qc](https://github.com/ElonDormancy/QuantumSimulator/blob/main/doc/QSCYI/QFT_8.png)
+![QFT_8_qc](https://github.com/ElonDormancy/QuantumSimulator/blob/main/doc/QSCYI/QFT_8_qc.png)
