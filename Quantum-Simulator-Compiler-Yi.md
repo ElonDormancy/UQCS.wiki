@@ -46,12 +46,12 @@ For example:Quantum Fourier Transform of 8 qubits
 
 YI:
 
-![QFT_8](D:\桌面\Yi.js\QSCYI\QFT_8.png)
+![QFT_8](https://github.com/ElonDormancy/QuantumSimulator/blob/main/doc/QSCYI/QFT_8.png)
 
 `plot_quantum_circuit(qubits,cir)`
 
-![QFT_8_pqc](D:\桌面\Yi.js\QSCYI\QFT_8_pqc.png)
+![QFT_8_pqc](https://github.com/ElonDormancy/QuantumSimulator/blob/main/doc/QSCYI/QFT_8.png)
 
 Qcircuit:
 
-![QFT_8_qc](D:\桌面\Yi.js\QSCYI\QFT_8_qc.png)
+![QFT_8_qc](https://github.com/ElonDormancy/QuantumSimulator/blob/main/doc/QSCYI/QFT_8.png)
